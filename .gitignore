@@ -1,0 +1,6 @@
+*.gba
+*.sav
+*.ss*
+rom/
+build/
+__pycache__/
