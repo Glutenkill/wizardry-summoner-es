@@ -132,3 +132,38 @@ pon2:
     adds r7,r0,#0
     pop {r0,r1,r3,pc}
 .balign 4
+.global letra
+@ teclado: letra(r0=columna, r1=fila*2, r2=tabla) -> codigo bajo el cursor
+@ filas con {x}: busca la letra cuya x es columna*8; si no, comportamiento original
+letra:
+    push {r4,r5}
+    lsls r1,r1,#2
+    ldr r1,[r1,r2]
+    ldrh r2,[r1]
+    lsrs r3,r2,#8
+    cmp r3,#0x80
+    beq 2f
+    lsls r0,r0,#1
+    ldrh r0,[r1,r0]
+    b 9f
+2:  lsls r0,r0,#3          @ x buscada
+    ldr r4,=0xffff
+3:  ldrh r2,[r1]
+    adds r1,#2
+    cmp r2,r4
+    beq 8f
+    lsrs r3,r2,#8
+    cmp r3,#0x80
+    bne 3b
+    movs r3,#0xff
+    ands r2,r3
+    cmp r2,r0
+    bne 3b
+    ldrh r0,[r1]
+    lsrs r3,r0,#15
+    beq 9f
+8:  movs r0,#0
+9:  pop {r4,r5}
+    bx lr
+    .pool
+.balign 4

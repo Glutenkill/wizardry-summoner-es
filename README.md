@@ -40,11 +40,12 @@ Esta traducción está hecha **directamente desde el japonés**.
 | Intro | ✅ |
 | Créditos | ✅ |
 
-> ⚠️ **Es una beta.** Está traducido todo el texto jugable. Solo quedan en japonés los menús de depuración, y el teclado de nombres.
+> ⚠️ **Es una beta.** Está traducido todo el texto jugable. Solo quedan en japonés los menús de depuración, .
 
 ## 🔧 Qué hay bajo el capó
 
 - 🔤 **Letra proporcional** con tildes, ñ, ¿ y ¡. El original avanzaba 8 píxeles fijos por letra.
+- ⌨️ **Teclado latino** con tildes, ñ, ¿ y ¡ para los nombres.
 - 🏷️ **Nombres de hasta 15 letras**. El original los cortaba a 11.
 - 📦 **Textos nuevos en la zona libre de la ROM**, que sigue ocupando 4 MB.
 
@@ -65,7 +66,7 @@ Los detalles técnicos están en [`NOTAS.md`](NOTAS.md).
 
 **3.** Aplícalo con Floating IPS u otro programa compatible con BPS.
 
-**4.** Comprueba el resultado: 4 MB y CRC32 `129D8592`.
+**4.** Comprueba el resultado: 4 MB y CRC32 `105A2CC8`.
 
 > 🚫 Este repositorio **no contiene la ROM** ni enlaces a ella. Por favor, no la pidas en las issues.
 
