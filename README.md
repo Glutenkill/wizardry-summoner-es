@@ -8,7 +8,7 @@
 ![Estado](https://img.shields.io/badge/estado-beta_2-orange)
 ![Plataforma](https://img.shields.io/badge/plataforma-Game_Boy_Advance-8A2BE2)
 ![Idioma](https://img.shields.io/badge/idioma-espa%C3%B1ol-red)
-![Textos](https://img.shields.io/badge/textos-90%25-yellow)
+![Textos](https://img.shields.io/badge/textos-100%25-yellow)
 ![Parche](https://img.shields.io/badge/parche-BPS-blue)
 
 **⬇️ [Descargar el parche (beta 2)](wizardry-summoner-es-beta2.bps)**
@@ -36,11 +36,11 @@ Esta traducción está hecha **directamente desde el japonés**.
 | Descripciones de conjuros | ✅ |
 | Objetos y equipo | ✅ |
 | Diálogos e historia | ✅ |
-| Ficha del bestiario | ⏳ |
+| Ficha del catálogo de objetos | ✅ |
 | Intro (son imágenes, no texto) | ⏳ |
 | Créditos | ✅ |
 
-> ⚠️ **Es una beta.** Van 1.833 de 2.041 textos. El resto sigue en japonés, así que verás los dos idiomas mezclados.
+> ⚠️ **Es una beta.** Está traducido todo el texto jugable. Solo quedan en japonés los menús de depuración, el teclado de nombres y la intro (imágenes).
 
 ## 🔧 Qué hay bajo el capó
 
@@ -65,7 +65,7 @@ Los detalles técnicos están en [`NOTAS.md`](NOTAS.md).
 
 **3.** Aplícalo con Floating IPS u otro programa compatible con BPS.
 
-**4.** Comprueba el resultado: 4 MB y CRC32 `C759169B`.
+**4.** Comprueba el resultado: 4 MB y CRC32 `77EEECE3`.
 
 > 🚫 Este repositorio **no contiene la ROM** ni enlaces a ella. Por favor, no la pidas en las issues.
 
