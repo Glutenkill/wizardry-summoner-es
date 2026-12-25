@@ -33,3 +33,21 @@ def aplica(R):
 if __name__=='__main__':
     import glob
     R=bytearray(open(glob.glob(RAIZ+'/rom/*.gba')[0],'rb').read());aplica(R)
+
+# ---------- firma en el fondo del título (8bpp; bloques de abajo a la derecha, filas 18-19, columnas 20-29)
+def _dir(r,c): return (0x14f424+(c-19)*64) if r==18 else (0x14fa64+(c-20)*64)
+def firma(R,lineas=('Traducción:','Glutenkill')):
+    p=open(RAIZ+'/tools/titulo_pal.bin','rb').read()
+    P=np.array(struct.unpack('<256H',p[:512]));P=np.stack([(P&31)<<3,(P>>5&31)<<3,(P>>10&31)<<3],-1).astype(int)
+    t=np.zeros((16,80),np.uint8)
+    for r in (18,19):
+        for c in range(20,30): t[(r-18)*8:(r-18)*8+8,(c-20)*8:(c-20)*8+8]=np.frombuffer(bytes(R[_dir(r,c):_dir(r,c)+64]),np.uint8).reshape(8,8)
+    S=4;f=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Bold.ttf',int(7.5*S))
+    m=Image.new('L',(80*S,16*S));d=ImageDraw.Draw(m)
+    for k,l in enumerate(lineas): d.text((78*S-f.getlength(l),(k*8-1.5)*S),l,font=f,fill=255)
+    fill=np.array(m.resize((80,16),Image.LANCZOS)).astype(float)/255
+    sh=np.array(m.filter(ImageFilter.MaxFilter(7)).resize((80,16),Image.LANCZOS)).astype(float)/255
+    img=P[t].astype(float);img=img*(1-0.85*sh[...,None]);img=img*(1-fill[...,None])+np.array([248,248,240])*fill[...,None]
+    z=sh>0.02;d2=((img[z][:,None,:]-P[None,:,:])**2).sum(-1);t[z]=d2.argmin(-1)
+    for r in (18,19):
+        for c in range(20,30): R[_dir(r,c):_dir(r,c)+64]=t[(r-18)*8:(r-18)*8+8,(c-20)*8:(c-20)*8+8].tobytes()
