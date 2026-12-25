@@ -5,4 +5,4 @@ cd "$(dirname "$0")"; mkdir -p build
 python3 tools/extrae.py > /dev/null
 python3 tools/lee.py
 python3 tools/construye.py
-python3 tools/parche.py wizardry-summoner-es-beta1.bps
+python3 tools/parche.py wizardry-summoner-es-beta2.bps

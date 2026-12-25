@@ -5,13 +5,13 @@
 
 **Seis aventureros, una mazmorra y monstruos con los que pactar.**
 
-![Estado](https://img.shields.io/badge/estado-beta_1-orange)
+![Estado](https://img.shields.io/badge/estado-beta_2-orange)
 ![Plataforma](https://img.shields.io/badge/plataforma-Game_Boy_Advance-8A2BE2)
 ![Idioma](https://img.shields.io/badge/idioma-espa%C3%B1ol-red)
-![Textos](https://img.shields.io/badge/textos-56%25-yellow)
+![Textos](https://img.shields.io/badge/textos-90%25-yellow)
 ![Parche](https://img.shields.io/badge/parche-BPS-blue)
 
-**⬇️ [Descargar el parche (beta 1)](wizardry-summoner-es-beta1.bps)**
+**⬇️ [Descargar el parche (beta 2)](wizardry-summoner-es-beta2.bps)**
 
 ![Capturas del juego](capturas/juego.png)
 
@@ -33,14 +33,14 @@ Esta traducción está hecha **directamente desde el japonés**.
 | Creación y ficha de personaje | ✅ |
 | Mensajes de combate | ✅ |
 | Nombres de monstruos y conjuros | ✅ |
-| Descripciones de conjuros | 🔶 A medias |
-| Objetos y equipo | ⏳ |
-| Diálogos e historia | ⏳ |
+| Descripciones de conjuros | ✅ |
+| Objetos y equipo | ✅ |
+| Diálogos e historia | ✅ |
 | Ficha del bestiario | ⏳ |
 | Intro (son imágenes, no texto) | ⏳ |
-| Créditos | ⏳ |
+| Créditos | ✅ |
 
-> ⚠️ **Es una beta.** Van 1.147 de 2.041 textos. El resto sigue en japonés, así que verás los dos idiomas mezclados.
+> ⚠️ **Es una beta.** Van 1.833 de 2.041 textos. El resto sigue en japonés, así que verás los dos idiomas mezclados.
 
 ## 🔧 Qué hay bajo el capó
 
@@ -61,11 +61,11 @@ Los detalles técnicos están en [`NOTAS.md`](NOTAS.md).
 | **CRC32** | `B3C77A61` |
 | **SHA-1** | `c4ddb35319b8ed0f2e3d281ad93e42a0db757cd5` |
 
-**2.** Descarga [`wizardry-summoner-es-beta1.bps`](wizardry-summoner-es-beta1.bps).
+**2.** Descarga [`wizardry-summoner-es-beta2.bps`](wizardry-summoner-es-beta2.bps).
 
 **3.** Aplícalo con Floating IPS u otro programa compatible con BPS.
 
-**4.** Comprueba el resultado: 4 MB y CRC32 `1D664F6D`.
+**4.** Comprueba el resultado: 4 MB y CRC32 `54742DDA`.
 
 > 🚫 Este repositorio **no contiene la ROM** ni enlaces a ella. Por favor, no la pidas en las issues.
 
