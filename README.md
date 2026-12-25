@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🐉 WIZARDRY SUMMONER
+# WIZARDRY SUMMONER
 ### ウィザードリィ サモナー · en español
 
 **Seis aventureros, una mazmorra y monstruos con los que pactar.**
@@ -11,7 +11,7 @@
 ![Textos](https://img.shields.io/badge/textos-100%25-yellow)
 ![Parche](https://img.shields.io/badge/parche-BPS-blue)
 
-**⬇️ [Descargar el parche (beta 2)](wizardry-summoner-es-beta2.bps)**
+**[Descargar el parche (beta 2)](wizardry-summoner-es-beta2.bps)**
 
 ![Capturas del juego](capturas/juego.png)
 
@@ -19,39 +19,39 @@
 
 ---
 
-## ⚔️ El juego
+## El juego
 
 **Wizardry Summoner** es un juego de rol en primera persona de Media Rings para Game Boy Advance, de 2001. Formas un grupo en la ciudad, bajas a la mazmorra y peleas por turnos. Su novedad es el invocador, que hace luchar a los monstruos de tu lado.
 
 Esta traducción está hecha **directamente desde el japonés**.
 
-## 📊 Progreso
+## Progreso
 
 | Parte | Estado |
 |:--|:--:|
-| Menús, ciudad y campamento | ✅ |
-| Creación y ficha de personaje | ✅ |
-| Mensajes de combate | ✅ |
-| Nombres de monstruos y conjuros | ✅ |
-| Descripciones de conjuros | ✅ |
-| Objetos y equipo | ✅ |
-| Diálogos e historia | ✅ |
-| Ficha del catálogo de objetos | ✅ |
-| Intro | ✅ |
-| Créditos | ✅ |
+| Menús, ciudad y campamento | Hecho |
+| Creación y ficha de personaje | Hecho |
+| Mensajes de combate | Hecho |
+| Nombres de monstruos y conjuros | Hecho |
+| Descripciones de conjuros | Hecho |
+| Objetos y equipo | Hecho |
+| Diálogos e historia | Hecho |
+| Ficha del catálogo de objetos | Hecho |
+| Intro | Hecho |
+| Créditos | Hecho |
 
-> ⚠️ **Es una beta.** Está traducido todo el texto jugable. Solo quedan en japonés los menús de depuración, .
+> **Es una beta.** Está traducido todo el texto jugable. Solo quedan en japonés los menús de depuración, .
 
-## 🔧 Qué hay bajo el capó
+## Qué hay bajo el capó
 
-- 🔤 **Letra proporcional** con tildes, ñ, ¿ y ¡. El original avanzaba 8 píxeles fijos por letra.
-- ⌨️ **Teclado latino** con tildes, ñ, ¿ y ¡ para los nombres.
-- 🏷️ **Nombres de hasta 15 letras**. El original los cortaba a 11.
-- 📦 **Textos nuevos en la zona libre de la ROM**, que sigue ocupando 4 MB.
+- **Letra proporcional** con tildes, ñ, ¿ y ¡. El original avanzaba 8 píxeles fijos por letra.
+- ⌨ **Teclado latino** con tildes, ñ, ¿ y ¡ para los nombres.
+- **Nombres de hasta 15 letras**. El original los cortaba a 11.
+- **Textos nuevos en la zona libre de la ROM**, que sigue ocupando 4 MB.
 
 Los detalles técnicos están en [`NOTAS.md`](NOTAS.md).
 
-## 🚀 Instalación
+## Instalación
 
 **1.** Consigue tu propia copia de la ROM japonesa y comprueba que coincide:
 
@@ -68,23 +68,23 @@ Los detalles técnicos están en [`NOTAS.md`](NOTAS.md).
 
 **4.** Comprueba el resultado: 4 MB y CRC32 `105A2CC8`.
 
-> 🚫 Este repositorio **no contiene la ROM** ni enlaces a ella. Por favor, no la pidas en las issues.
+> Este repositorio **no contiene la ROM** ni enlaces a ella. Por favor, no la pidas en las issues.
 
-## 🎮 Compatibilidad
+## Compatibilidad
 
 | Emulador | Resultado |
 |:--|:--|
-| mGBA | ✅ Probado: ciudad, formación de grupo, mazmorra y un combate |
-| Otros emuladores | ❔ Sin probar |
-| Consola real | ❔ Sin probar |
+| mGBA | Hecho Probado: ciudad, formación de grupo, mazmorra y un combate |
+| Otros emuladores | Sin probar |
+| Consola real | Sin probar |
 
 Empieza una partida nueva: no se han probado partidas guardadas de la versión japonesa.
 
-## 🐛 ¿Has encontrado un error?
+## ¿Has encontrado un error?
 
 Abre una [issue](../../issues) con una captura, el emulador que usas y dónde ha ocurrido.
 
-## 🙏 Créditos
+## Créditos
 
 | | |
 |:--|:--|
@@ -92,7 +92,7 @@ Abre una [issue](../../issues) con una captura, el emulador que usas y dónde ha
 | **Programación, herramientas y borrador** | Con ayuda de Claude (Anthropic) |
 | **Juego original** | Media Rings, 2001 |
 
-## ⚖️ Aviso legal
+## Aviso legal
 
 Proyecto de aficionados, gratuito y sin ánimo de lucro, sin relación con los propietarios de Wizardry ni con Media Rings. Todos los derechos del juego y de la marca pertenecen a sus propietarios. **Prohibida la venta** de este parche o de cartuchos que lo incluyan.
 
@@ -100,6 +100,6 @@ Proyecto de aficionados, gratuito y sin ánimo de lucro, sin relación con los p
 
 <div align="center">
 
-**Si te ha gustado, deja una ⭐ y cuéntaselo a alguien.**
+**Si te ha gustado, deja una estrella y cuéntaselo a alguien.**
 
 </div>
