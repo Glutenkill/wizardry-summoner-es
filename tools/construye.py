@@ -146,7 +146,9 @@ if __name__=='__main__':
         struct.pack_into('<I',R,P+0x1000+4*o['id'],0x8000000+pool[b])
         for p in o['ptr']: struct.pack_into('<I',R,int(p,16),0x8000000+pool[b])
         n+=1
-    assert q<0x3f0000 and len(R)==len(D)
+    assert q<0x3e0000 and len(R)==len(D)
+    import intro_es
+    print('intro: %d bloques'%intro_es.aplica(R))
     open(B+'build/wizardry-summoner-es.gba','wb').write(R)
     print('textos puestos %d de %d (%.0f%%); espacio usado %d KB'%(n,len(TX),100*n/len(TX),(q-P)//1024))
     for e in err: print('AVISO',e)

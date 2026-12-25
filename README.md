@@ -37,10 +37,10 @@ Esta traducción está hecha **directamente desde el japonés**.
 | Objetos y equipo | ✅ |
 | Diálogos e historia | ✅ |
 | Ficha del catálogo de objetos | ✅ |
-| Intro (son imágenes, no texto) | ⏳ |
+| Intro | ✅ |
 | Créditos | ✅ |
 
-> ⚠️ **Es una beta.** Está traducido todo el texto jugable. Solo quedan en japonés los menús de depuración, el teclado de nombres y la intro (imágenes).
+> ⚠️ **Es una beta.** Está traducido todo el texto jugable. Solo quedan en japonés los menús de depuración, y el teclado de nombres.
 
 ## 🔧 Qué hay bajo el capó
 
@@ -65,7 +65,7 @@ Los detalles técnicos están en [`NOTAS.md`](NOTAS.md).
 
 **3.** Aplícalo con Floating IPS u otro programa compatible con BPS.
 
-**4.** Comprueba el resultado: 4 MB y CRC32 `49518596`.
+**4.** Comprueba el resultado: 4 MB y CRC32 `129D8592`.
 
 > 🚫 Este repositorio **no contiene la ROM** ni enlaces a ella. Por favor, no la pidas en las issues.
 
