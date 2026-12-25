@@ -65,7 +65,7 @@ Los detalles técnicos están en [`NOTAS.md`](NOTAS.md).
 
 **3.** Aplícalo con Floating IPS u otro programa compatible con BPS.
 
-**4.** Comprueba el resultado: 4 MB y CRC32 `54742DDA`.
+**4.** Comprueba el resultado: 4 MB y CRC32 `C759169B`.
 
 > 🚫 Este repositorio **no contiene la ROM** ni enlaces a ella. Por favor, no la pidas en las issues.
 

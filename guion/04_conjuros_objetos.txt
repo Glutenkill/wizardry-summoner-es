@@ -5,7 +5,7 @@
 1304=Combate: deja a un enemigo con/1-8 PV. No afecta a no muertos/
 1305=Te devuelve a la ciudad, pero/al usarlo olvidas el hechizo/
 1306=Combate: 12-72 de daño/a todos los enemigos/
-1307=Revive con todos los PV al que esté/en agonía o muerto. Si falla, pasa/a muerto o a enterrado/
+1307=Revive con todos los PV al que/esté en agonía o muerto. Si falla,/pasa a muerto o a enterrado/
 1308=Invoca un monstruo de rango 1/
 1309=Permite identificar monstruos./No se puede usar en combate/
 1310=Combate: baja 2 la CA/de un aliado/

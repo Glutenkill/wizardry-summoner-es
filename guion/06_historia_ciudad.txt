@@ -78,7 +78,7 @@
 1877=Aquí está la Carta al rey
 1878=La luz eterna que solo/obtienen los poderosos
 1879=En ese laberinto habitan/una ambición y unos sueños/sin límite
-1880=Y una vez más, nuevos retadores/dispuestos a jugarse la vida/en el laberinto
+1880=Y una vez más, nuevos retadores,/dispuestos a jugarse la vida/en el laberinto,
 1881=se reúnen en la ciudad del/castillo y cruzan las pesadas/puertas del palacio...
 1882=«Por orden del rey, este país/busca un objeto envuelto en/misterio llamado Ossacaptis»
 1883=«El rey ha prometido riquezas/y honores al aventurero/que lo traiga»
