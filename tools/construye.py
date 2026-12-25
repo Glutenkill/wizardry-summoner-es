@@ -161,6 +161,7 @@ if __name__=='__main__':
     assert q<0x3e0000 and len(R)==len(D)
     import intro_es
     print('intro: %d bloques'%intro_es.aplica(R))
+    import pulsa; pulsa.aplica(R)
     open(B+'build/wizardry-summoner-es.gba','wb').write(R)
     print('textos puestos %d de %d (%.0f%%); espacio usado %d KB'%(n,len(TX),100*n/len(TX),(q-P)//1024))
     for e in err: print('AVISO',e)
