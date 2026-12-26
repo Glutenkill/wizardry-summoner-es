@@ -167,3 +167,65 @@ letra:
     bx lr
     .pool
 .balign 4
+.global azar
+@ al validar el nombre de un personaje nuevo: si está vacío, pone uno al azar (tabla en 0x3F8000)
+azar:
+    push {r0}
+    ldr r1,=0x03000880
+    ldrh r2,[r1]
+    ldr r3,=0xffff
+    cmp r2,r3
+    bne 5f
+    ldr r2,=0x04000006
+    ldrh r2,[r2]
+    movs r3,#15
+    ands r2,r3
+    lsls r2,r2,#5
+    ldr r3,=0x083f8000
+    adds r3,r3,r2
+6:  ldrh r2,[r3]
+    strh r2,[r1]
+    adds r1,#2
+    adds r3,#2
+    ldr r0,=0xffff
+    cmp r2,r0
+    bne 6b
+5:  pop {r0}
+    push {r4,r5,r6,lr}
+    adds r1,r0,#0
+    adds r1,#0x57
+    ldrb r1,[r1]
+    ldr r3,=0x0804ddc1
+    bx r3
+    .pool
+.balign 4
+.global nombre2
+@ START con el nombre vacío: copia un nombre de la tabla (0x3F8000) en r1; devuelve longitud-1
+nombre2:
+    push {r4,lr}
+    ldr r2,=0x04000006
+    ldrh r2,[r2]
+    ldr r3,=0x04000004
+    ldrh r3,[r3]
+    eors r2,r3
+    movs r3,#15
+    ands r2,r3
+    lsls r2,r2,#5
+    ldr r3,=0x083f8000
+    adds r3,r3,r2
+    movs r0,#0
+    ldr r4,=0xffff
+7:  ldrh r2,[r3]
+    cmp r2,r4
+    beq 8f
+    strh r2,[r1]
+    adds r1,#2
+    adds r3,#2
+    adds r0,#1
+    b 7b
+8:  subs r0,#1
+    pop {r4}
+    pop {r1}
+    bx r1
+    .pool
+.balign 4

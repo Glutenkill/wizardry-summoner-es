@@ -269,7 +269,7 @@
 605=Los personajes muertos/no están en la mazmorra
 621=Escribe
 622={x24}L\R: cambiar letras{x144}START: aceptar
-623=Escribe un nombre
+623=Nombre
 696=Elige un arma
 697=Elige una armadura
 698=Elige un escudo

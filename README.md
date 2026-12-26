@@ -66,7 +66,7 @@ Los detalles técnicos están en [`NOTAS.md`](NOTAS.md).
 
 **3.** Aplícalo con Floating IPS u otro programa compatible con BPS.
 
-**4.** Comprueba el resultado: 4 MB y CRC32 `662D2F95`.
+**4.** Comprueba el resultado: 4 MB y CRC32 `EFF1C4F3`.
 
 > Este repositorio **no contiene la ROM** ni enlaces a ella. Por favor, no la pidas en las issues.
 
@@ -79,6 +79,13 @@ Los detalles técnicos están en [`NOTAS.md`](NOTAS.md).
 | Consola real | Sin probar |
 
 Empieza una partida nueva: no se han probado partidas guardadas de la versión japonesa.
+
+## Problemas conocidos
+
+- Solo funciona con la **Rev 1** (CRC32 `B3C77A61`). La primera edición del cartucho (CRC32 `71695A71`) no vale.
+- El modo de cable link no se ha probado con dos consolas.
+- Los nombres escritos en japonés en partidas guardadas de la versión original se quedan en japonés.
+- Aún falta una partida completa de principio a fin.
 
 ## ¿Has encontrado un error?
 
