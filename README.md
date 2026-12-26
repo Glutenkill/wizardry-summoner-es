@@ -45,7 +45,7 @@ Esta traducción está hecha **directamente desde el japonés**.
 ## Qué hay bajo el capó
 
 - **Letra proporcional** con tildes, ñ, ¿ y ¡. El original avanzaba 8 píxeles fijos por letra.
-- ⌨ **Teclado latino** con tildes, ñ, ¿ y ¡ para los nombres.
+- **Teclado latino** con tildes, ñ, ¿ y ¡ para los nombres. Si pulsas START con el nombre vacío, el juego propone uno en castellano.
 - **Nombres de hasta 15 letras**. El original los cortaba a 11.
 - **Textos nuevos en la zona libre de la ROM**, que sigue ocupando 4 MB.
 
